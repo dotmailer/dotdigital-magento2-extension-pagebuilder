@@ -1,3 +1,11 @@
+# 1.1.1
+
+### Improvements
+- We added unit test coverage for the form data controller and form management model.
+
+### Bug fixes
+- We fixed an error in Page Builder when the selected Dotdigital form no longer exists. [External contribution](https://github.com/dotmailer/dotdigital-magento2-extension-pagebuilder/pull/1)
+
 # 1.1.0
 
 ### Improvements
